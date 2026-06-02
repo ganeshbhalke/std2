@@ -1,0 +1,44 @@
+
+
+<div class="card mt-5 ">
+    <div class="card-body ">
+        <div class="table-responsive">
+        <table class="table table-bordered  gana">
+            <thead>
+                <tr>
+                    <th>Sr No</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                    <th>Contact</th>
+                    <th>Edit</th>
+                    <th>Delet</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let stud of getstudentArr; let i=index">
+                    <td>{{i+1}}</td>
+                    <td>{{stud.name}}</td>
+                    <td>{{stud.email}}</td>
+                    <td>{{stud.course}}</td>
+                    <td>{{stud.contact}}</td>
+                    <td>
+                        <button
+                        (click)="onedit(stud)"
+                        mat-mini-fab color="primary">
+          <mat-icon>edit</mat-icon>
+        </button>
+                    </td>
+                    <td>
+                        <button
+                        (click)="onremove(stud.id)"
+                        mat-mini-fab color="warn">
+          <mat-icon>delete</mat-icon>
+        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    </div>
+</div>
